@@ -1,5 +1,9 @@
 # ANCHOR
 
+<p align="center">
+  <img src="docs/assets/phi-drift-mark.jpeg" alt="PHI//DRIFT carbon-fiber and orange company emblem" width="220" />
+</p>
+
 **PHI//DRIFT — Founding Mission & Guiding Principles**
 
 *Human Vision. Machine Intelligence. A Future We Build Together.*
